@@ -1,5 +1,8 @@
 # Azure_Sales_Customer_Pipelining
 
+![Azure Medallion Pipeline — HTTP → ADF → Data Lake → Databricks → Synapse → Power BI](assets/azure_sales_pipeline.gif)
+*Medallion architecture: HTTP source → Azure Data Factory → Bronze/Silver/Gold Data Lake → Databricks → Synapse Analytics → Power BI.*
+
 sales customer dataset from [kaggle](https://www.kaggle.com/datasets/ukveteran/adventure-works)
 
 # Objective
